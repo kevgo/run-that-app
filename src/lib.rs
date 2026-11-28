@@ -64,7 +64,7 @@ use crate::context::RuntimeContext;
 use crate::executables::{LoadOrInstallAppAndCarrierArgs, LoadOrInstallAppOutcome, RunMethod, load_or_install_app_and_carrier, load_or_install_apps};
 use crate::yard::Yard;
 use cli::Cli;
-pub use configuration::Version;
+pub use configuration::{FILE_NAME, Version};
 #[cfg(test)]
 pub use error::UserError;
 use logging::Log;
