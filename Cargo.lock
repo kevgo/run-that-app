@@ -648,7 +648,7 @@ dependencies = [
 
 [[package]]
 name = "run-that-app"
-version = "0.43.3"
+version = "0.43.4"
 dependencies = [
  "ahash",
  "big_s",
