@@ -1,5 +1,9 @@
 # run-that-app changelog
 
+# 0.43.4
+
+- API: exports the config filename
+
 # 0.43.3
 
 - new app: alphasort
